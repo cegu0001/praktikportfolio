@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #111;
+  line-height: 1.7;
+}
+
+/* Container */
+.container {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero */
+header {
+  padding: 100px 0 60px;
+  text-align: center;
+  background-color: black;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 10px;
+}
+
+.btn {
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  border: 1px solid white;
+  margin: 0 5px;
+  transition: 0.3s ease;
+  color: white;
+}
+
+.btn:hover {
+  background-color: grey;
+  color: white;
+}
+
+/* Sections */
+.section {
+  padding: 60px 0;
+}
+
+.section h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.section p {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Skills */
+.skills-list {
+  list-style: none;
+  columns: 2;
+  column-gap: 40px;
+}
+
+.skills-list li {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* Links */
+a {
+  color: #111;
+  text-decoration: none;
+  border-bottom: 1px solid #ccc;
+}
+
+a:hover {
+  border-bottom: 1px solid #111;
+}
+
+/* Footer */
+footer {
+  padding: 40px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+}
